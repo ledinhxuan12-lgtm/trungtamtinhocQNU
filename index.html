@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trung tâm Tin học QNU</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #123b78;
+    background: #fff;
+}
+
+/* HEADER */
+header {
+    min-height: 95px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.logo-text {
+    border-left: 2px solid #174b91;
+    padding-left: 20px;
+}
+
+.logo-text h1 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo-text p {
+    font-style: italic;
+    margin-top: 7px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123b78;
+    font-weight: bold;
+    padding: 12px;
+}
+
+nav a:hover {
+    background: #0751a3;
+    color: white;
+    border-radius: 25px;
+}
+
+/* BANNER */
+.banner {
+    min-height: 310px;
+    display: flex;
+    align-items: center;
+    padding: 45px 9%;
+    background:
+        linear-gradient(90deg, #03418e 0%, #0863b9 55%, #167bc5 100%);
+    color: white;
+}
+
+.banner-content {
+    max-width: 650px;
+}
+
+.banner h2 {
+    font-size: 43px;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 23px;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.banner a {
+    display: inline-block;
+    background: white;
+    color: #06468e;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* GIỚI THIỆU */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 40px 6%;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about h2 {
+    font-size: 29px;
+    margin-bottom: 18px;
+}
+
+.about p {
+    color: #263d5c;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.about img {
+    width: 48%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about a {
+    display: inline-block;
+    margin-top: 18px;
+    background: #0873cc;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* KHÓA HỌC */
+.courses-section {
+    background: #e5f3ff;
+    padding: 35px 5% 45px;
+    text-align: center;
+}
+
+.courses-section h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    background: white;
+    padding: 22px 18px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #d1e1f0;
+}
+
+.course-icon {
+    font-size: 50px;
+    min-width: 65px;
+    text-align: center;
+}
+
+.course-info {
+    border-left: 2px solid #0751a3;
+    padding-left: 15px;
+}
+
+.course-info h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.course-info p {
+    color: #333;
+    line-height: 1.5;
+}
+
+.course-info a {
+    display: inline-block;
+    margin-top: 10px;
+    background: #0873cc;
+    color: white;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #073b83;
+    color: white;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+footer p {
+    font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .courses {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PHẦN ĐẦU TRANG -->
+<header>
+    <div class="logo">
+        <img src="logo.webp" alt="Logo Đại học Quy Nhơn">
+
+        <div class="logo-text">
+            <h1>TRUNG TÂM TIN HỌC QNU</h1>
+            <p>Nâng cao kỹ năng công nghệ - Kiến tạo tương lai</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#courses">Khóa học</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
+</header>
+
+<!-- BANNER -->
+<div class="banner" id="home">
+    <div class="banner-content">
+        <h2>TRUNG TÂM TIN HỌC QNU</h2>
+
+        <p>Nâng cao kỹ năng công nghệ - Kiến tạo tương lai</p>
+
+        <a href="#courses">Khám phá khóa học ➜</a>
+    </div>
+</div>
+
+<!-- GIỚI THIỆU -->
+<section class="about" id="about">
+
+    <div class="about-content">
+        <h2>GIỚI THIỆU TRUNG TÂM</h2>
+
+        <p>
+            Trung tâm Tin học QNU là đơn vị đào tạo,
+            bồi dưỡng kỹ năng tin học, lập trình và
+            thiết kế website, góp phần nâng cao năng lực
+            công nghệ cho học sinh, sinh viên và người đi làm.
+        </p>
+
+        <a href="#courses">Tìm hiểu thêm ➜</a>
+    </div>
+
+    <img src="phongmay.jpg"
+         alt="Phòng máy tính Trung tâm Tin học QNU">
+
+</section>
+
+<!-- DANH MỤC KHÓA HỌC -->
+<section class="courses-section" id="courses">
+
+    <h2>DANH MỤC KHÓA HỌC</h2>
+
+    <div class="courses">
+
+        <div class="course-card">
+            <div class="course-icon">💻</div>
+
+            <div class="course-info">
+                <h3>Tin học văn phòng</h3>
+
+                <p>
+                    Word, Excel, PowerPoint và
+                    kỹ năng sử dụng máy tính.
+                </p>
+
+                <a href="#contact">Đăng ký học ➜</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">👨‍💻</div>
+
+            <div class="course-info">
+                <h3>Lập trình</h3>
+
+                <p>
+                    Scratch, Python, C/C++
+                    và cơ sở dữ liệu.
+                </p>
+
+                <a href="#contact">Đăng ký học ➜</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">🌐</div>
+
+            <div class="course-info">
+                <h3>Thiết kế website</h3>
+
+                <p>
+                    HTML, CSS và xây dựng
+                    giao diện website.
+                </p>
+
+                <a href="#contact">Đăng ký học ➜</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CHÂN TRANG -->
+<footer id="contact">
+
+    <h3>🎓 TRUNG TÂM TIN HỌC QNU</h3>
+
+    <p>Trường Đại học Quy Nhơn</p>
+
+    <p>Cùng bạn vươn tới tri thức ♥</p>
+
+</footer>
+
+</body>
+</html>
